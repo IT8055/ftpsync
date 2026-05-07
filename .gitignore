@@ -1,0 +1,40 @@
+# Claude Code working directory
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+*.whl
+.installed.cfg
+pip-wheel-metadata/
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local-only test scratch
+/tmp-*
+/scratch/
+
+# OS / sync clutter
+Thumbs.db
+desktop.ini
+.directory
+*.bak
